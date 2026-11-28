@@ -29,3 +29,11 @@ langchain_astradb
 langchain_pinecone
 rank_bm25
 wikipedia
+langgraph
+langchain-groq
+
+arxiv
+
+psycopg2-binary
+pgvector
+langchain-postgres
